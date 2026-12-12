@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "fusion_inputs": [
+    "embedding",
+    "texture"
+  ],
+  "threshold": 0.5,
+  "backbone_checkpoint": "final_111_DeepFakeClassifier_tf_efficientnet_b7_ns_0_36",
+  "texture_train_augmented_copies": 2,
+  "training_jpeg_quality": 95,
+  "training_resolution": [
+    256,
+    256
+  ],
+  "trained_on": "balanced real (FFHQ-style photos) vs fake (StyleGAN-generated) 256x256 face images, train split of the provided real.zip / fake.zip",
+  "domain_note": "Trained and tested on still 256x256 face images: real photographs vs StyleGAN-generated faces. Not validated on face-swap videos, other generators, or heavily re-encoded images.",
+  "seed": 42,
+  "branches": [
+    "embedding",
+    "texture"
+  ],
+  "calibration": {
+    "a": 0.9716645781382957,
+    "b": 0.13315283848358192
+  }
+}

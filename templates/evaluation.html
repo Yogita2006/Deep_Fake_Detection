@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepGuard 2.0 - Model evaluation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='v2.css') }}">
+    <style>
+        .eval { max-width: 1100px; margin: 0 auto; text-align: left; }
+        .eval table { border-collapse: collapse; width: 100%; margin: 10px 0 24px; font-size: 0.9em; }
+        .scroll { overflow-x: auto; }
+        .eval th { white-space: normal; max-width: 150px; }
+        .eval th, .eval td { border-bottom: 1px solid rgba(127,127,127,.3); padding: 6px 8px; text-align: right; }
+        .eval th:first-child, .eval td:first-child { text-align: left; }
+        .plots { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+        .plots figure { margin: 0; }
+        .plots img { width: 100%; border-radius: 8px; background: #fff; }
+        .note { padding: 10px 14px; border-left: 4px solid #f59e0b; background: rgba(245,158,11,.08); }
+    </style>
+</head>
+<body>
+<div class="pattern-bg"></div>
+<div class="container eval">
+    <h1>Model evaluation <small class="version-tag">DeepGuard 2.0</small></h1>
+    <p><a href="{{ url_for('detect_deepfake_page') }}">Back to detection</a></p>
+    <div id="content">Loading reports/evaluation.json ...</div>
+</div>
+<script>
+function esc(t) { return String(t == null ? "" : t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+const DECIMAL = new Set(["roc_auc", "roc_auc_95ci", "pr_auc (fake)", "brier_score", "expected_calibration_error", "log_loss"]);
+function fmt(v, key) {
+    if (Array.isArray(v)) return v.map(x => fmt(x, key)).join(" – ");
+    if (typeof v !== "number") return esc(v);
+    return DECIMAL.has(key) ? v.toFixed(3) : (v * 100).toFixed(1) + "%";
+}
+fetch("/reports/evaluation.json").then(r => r.json()).then(ev => {
+    let h = `<p class="note">${esc(ev.scope_note)}</p>`;
+    h += `<h2>Held-out test split (${ev.test_size} images, never used for training or selection)</h2><div class="scroll"><table><tr><th>Metric</th>`;
+    const models = Object.keys(ev.test);
+    models.forEach(m => h += `<th>${esc(m)}</th>`);
+    h += "</tr>";
+    ev.metric_order.forEach(k => {
+        h += `<tr><td>${esc(k)}</td>`;
+        models.forEach(m => { const v = ev.test[m][k]; h += `<td>${v === undefined ? "" : fmt(v, k)}</td>`; });
+        h += "</tr>";
+    });
+    h += "</table></div>";
+    if (ev.robustness_gan_specialist) {
+        h += `<h2>Robustness check: GAN-face specialist on the same test images, re-encoded</h2><table><tr><th>Condition</th><th>Accuracy</th><th>ROC-AUC</th></tr>`;
+        Object.entries(ev.robustness_gan_specialist).filter(([k]) => k !== 'note').forEach(([k, v]) => h += `<tr><td>${esc(k)}</td><td>${fmt(v.accuracy, 'accuracy')}</td><td>${fmt(v.roc_auc, 'roc_auc')}</td></tr>`);
+        h += "</table>";
+    }
+    h += "<h2>Plots</h2><div class='plots'>";
+    (ev.plots || []).forEach(p => h += `<figure><img src="/reports/${esc(p.file)}" alt="${esc(p.title)}"><figcaption>${esc(p.title)}</figcaption></figure>`);
+    h += "</div>";
+    h += "<h2>Limitations</h2><ul>" + (ev.limitations || []).map(l => `<li>${esc(l)}</li>`).join("") + "</ul>";
+    document.getElementById("content").innerHTML = h;
+}).catch(() => { document.getElementById("content").textContent = "reports/evaluation.json not found. Run training/evaluate.py."; });
+</script>
+</body>
+</html>

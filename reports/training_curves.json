@@ -1,0 +1,434 @@
+{
+  "regularisation": {
+    "embedding": [
+      {
+        "C": 0.0003,
+        "train": {
+          "accuracy": 0.8543,
+          "balanced_accuracy": 0.8543,
+          "roc_auc": 0.9312,
+          "log_loss": 0.4364
+        },
+        "val": {
+          "accuracy": 0.8427,
+          "balanced_accuracy": 0.8426,
+          "roc_auc": 0.9128,
+          "log_loss": 0.4626
+        }
+      },
+      {
+        "C": 0.001,
+        "train": {
+          "accuracy": 0.9034,
+          "balanced_accuracy": 0.9034,
+          "roc_auc": 0.9659,
+          "log_loss": 0.3319
+        },
+        "val": {
+          "accuracy": 0.8636,
+          "balanced_accuracy": 0.8636,
+          "roc_auc": 0.9282,
+          "log_loss": 0.393
+        }
+      },
+      {
+        "C": 0.003,
+        "train": {
+          "accuracy": 0.9396,
+          "balanced_accuracy": 0.9396,
+          "roc_auc": 0.9873,
+          "log_loss": 0.238
+        },
+        "val": {
+          "accuracy": 0.8636,
+          "balanced_accuracy": 0.8636,
+          "roc_auc": 0.9329,
+          "log_loss": 0.3519
+        }
+      },
+      {
+        "C": 0.01,
+        "train": {
+          "accuracy": 0.9751,
+          "balanced_accuracy": 0.9751,
+          "roc_auc": 0.9984,
+          "log_loss": 0.1456
+        },
+        "val": {
+          "accuracy": 0.8706,
+          "balanced_accuracy": 0.8706,
+          "roc_auc": 0.9331,
+          "log_loss": 0.3375
+        }
+      },
+      {
+        "C": 0.03,
+        "train": {
+          "accuracy": 0.9985,
+          "balanced_accuracy": 0.9985,
+          "roc_auc": 1.0,
+          "log_loss": 0.0809
+        },
+        "val": {
+          "accuracy": 0.8636,
+          "balanced_accuracy": 0.8636,
+          "roc_auc": 0.9318,
+          "log_loss": 0.355
+        }
+      },
+      {
+        "C": 0.1,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.037
+        },
+        "val": {
+          "accuracy": 0.8601,
+          "balanced_accuracy": 0.8601,
+          "roc_auc": 0.9306,
+          "log_loss": 0.4058
+        }
+      },
+      {
+        "C": 0.3,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.0165
+        },
+        "val": {
+          "accuracy": 0.8671,
+          "balanced_accuracy": 0.8672,
+          "roc_auc": 0.9286,
+          "log_loss": 0.4681
+        }
+      },
+      {
+        "C": 1.0,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.0064
+        },
+        "val": {
+          "accuracy": 0.8671,
+          "balanced_accuracy": 0.8671,
+          "roc_auc": 0.9268,
+          "log_loss": 0.5563
+        }
+      }
+    ],
+    "texture": [
+      {
+        "C": 0.0003,
+        "train": {
+          "accuracy": 0.8468,
+          "balanced_accuracy": 0.8468,
+          "roc_auc": 0.9199,
+          "log_loss": 0.4551
+        },
+        "val": {
+          "accuracy": 0.7937,
+          "balanced_accuracy": 0.7936,
+          "roc_auc": 0.8398,
+          "log_loss": 0.5314
+        }
+      },
+      {
+        "C": 0.001,
+        "train": {
+          "accuracy": 0.8853,
+          "balanced_accuracy": 0.8853,
+          "roc_auc": 0.9542,
+          "log_loss": 0.3654
+        },
+        "val": {
+          "accuracy": 0.7832,
+          "balanced_accuracy": 0.7833,
+          "roc_auc": 0.8685,
+          "log_loss": 0.4772
+        }
+      },
+      {
+        "C": 0.003,
+        "train": {
+          "accuracy": 0.9208,
+          "balanced_accuracy": 0.9208,
+          "roc_auc": 0.9777,
+          "log_loss": 0.2841
+        },
+        "val": {
+          "accuracy": 0.8042,
+          "balanced_accuracy": 0.8041,
+          "roc_auc": 0.8837,
+          "log_loss": 0.4409
+        }
+      },
+      {
+        "C": 0.01,
+        "train": {
+          "accuracy": 0.9623,
+          "balanced_accuracy": 0.9623,
+          "roc_auc": 0.9926,
+          "log_loss": 0.2009
+        },
+        "val": {
+          "accuracy": 0.8182,
+          "balanced_accuracy": 0.8182,
+          "roc_auc": 0.8864,
+          "log_loss": 0.4271
+        }
+      },
+      {
+        "C": 0.03,
+        "train": {
+          "accuracy": 0.9819,
+          "balanced_accuracy": 0.9819,
+          "roc_auc": 0.9984,
+          "log_loss": 0.1346
+        },
+        "val": {
+          "accuracy": 0.8042,
+          "balanced_accuracy": 0.8042,
+          "roc_auc": 0.8775,
+          "log_loss": 0.4575
+        }
+      },
+      {
+        "C": 0.1,
+        "train": {
+          "accuracy": 0.997,
+          "balanced_accuracy": 0.997,
+          "roc_auc": 1.0,
+          "log_loss": 0.0762
+        },
+        "val": {
+          "accuracy": 0.7902,
+          "balanced_accuracy": 0.7902,
+          "roc_auc": 0.8665,
+          "log_loss": 0.5655
+        }
+      },
+      {
+        "C": 0.3,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.0397
+        },
+        "val": {
+          "accuracy": 0.7762,
+          "balanced_accuracy": 0.7762,
+          "roc_auc": 0.8579,
+          "log_loss": 0.7421
+        }
+      },
+      {
+        "C": 1.0,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.0172
+        },
+        "val": {
+          "accuracy": 0.7622,
+          "balanced_accuracy": 0.7622,
+          "roc_auc": 0.8498,
+          "log_loss": 1.0115
+        }
+      }
+    ]
+  },
+  "learning": {
+    "embedding": [
+      {
+        "n_train": 140,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.1414
+        },
+        "val": {
+          "accuracy": 0.7238,
+          "balanced_accuracy": 0.7242,
+          "roc_auc": 0.7933,
+          "log_loss": 0.5654
+        }
+      },
+      {
+        "n_train": 272,
+        "train": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "roc_auc": 1.0,
+          "log_loss": 0.1408
+        },
+        "val": {
+          "accuracy": 0.7832,
+          "balanced_accuracy": 0.7834,
+          "roc_auc": 0.8613,
+          "log_loss": 0.4644
+        }
+      },
+      {
+        "n_train": 538,
+        "train": {
+          "accuracy": 0.9907,
+          "balanced_accuracy": 0.9906,
+          "roc_auc": 0.9997,
+          "log_loss": 0.1565
+        },
+        "val": {
+          "accuracy": 0.8147,
+          "balanced_accuracy": 0.8149,
+          "roc_auc": 0.9019,
+          "log_loss": 0.4009
+        }
+      },
+      {
+        "n_train": 800,
+        "train": {
+          "accuracy": 0.9812,
+          "balanced_accuracy": 0.9808,
+          "roc_auc": 0.9991,
+          "log_loss": 0.1501
+        },
+        "val": {
+          "accuracy": 0.8462,
+          "balanced_accuracy": 0.8463,
+          "roc_auc": 0.9192,
+          "log_loss": 0.3668
+        }
+      },
+      {
+        "n_train": 1061,
+        "train": {
+          "accuracy": 0.9802,
+          "balanced_accuracy": 0.9802,
+          "roc_auc": 0.9986,
+          "log_loss": 0.1493
+        },
+        "val": {
+          "accuracy": 0.8741,
+          "balanced_accuracy": 0.8742,
+          "roc_auc": 0.9279,
+          "log_loss": 0.3479
+        }
+      },
+      {
+        "n_train": 1325,
+        "train": {
+          "accuracy": 0.9751,
+          "balanced_accuracy": 0.9751,
+          "roc_auc": 0.9984,
+          "log_loss": 0.1456
+        },
+        "val": {
+          "accuracy": 0.8706,
+          "balanced_accuracy": 0.8706,
+          "roc_auc": 0.9331,
+          "log_loss": 0.3375
+        }
+      }
+    ],
+    "texture": [
+      {
+        "n_train": 140,
+        "train": {
+          "accuracy": 0.9929,
+          "balanced_accuracy": 0.9933,
+          "roc_auc": 1.0,
+          "log_loss": 0.1805
+        },
+        "val": {
+          "accuracy": 0.6853,
+          "balanced_accuracy": 0.6857,
+          "roc_auc": 0.7245,
+          "log_loss": 0.658
+        }
+      },
+      {
+        "n_train": 272,
+        "train": {
+          "accuracy": 0.9853,
+          "balanced_accuracy": 0.985,
+          "roc_auc": 0.999,
+          "log_loss": 0.1745
+        },
+        "val": {
+          "accuracy": 0.7273,
+          "balanced_accuracy": 0.7272,
+          "roc_auc": 0.7712,
+          "log_loss": 0.597
+        }
+      },
+      {
+        "n_train": 538,
+        "train": {
+          "accuracy": 0.9814,
+          "balanced_accuracy": 0.9814,
+          "roc_auc": 0.9985,
+          "log_loss": 0.1855
+        },
+        "val": {
+          "accuracy": 0.7692,
+          "balanced_accuracy": 0.7693,
+          "roc_auc": 0.8333,
+          "log_loss": 0.5111
+        }
+      },
+      {
+        "n_train": 800,
+        "train": {
+          "accuracy": 0.97,
+          "balanced_accuracy": 0.97,
+          "roc_auc": 0.996,
+          "log_loss": 0.1906
+        },
+        "val": {
+          "accuracy": 0.7762,
+          "balanced_accuracy": 0.7765,
+          "roc_auc": 0.8589,
+          "log_loss": 0.4699
+        }
+      },
+      {
+        "n_train": 1061,
+        "train": {
+          "accuracy": 0.9698,
+          "balanced_accuracy": 0.9698,
+          "roc_auc": 0.994,
+          "log_loss": 0.199
+        },
+        "val": {
+          "accuracy": 0.8112,
+          "balanced_accuracy": 0.8113,
+          "roc_auc": 0.879,
+          "log_loss": 0.4382
+        }
+      },
+      {
+        "n_train": 1325,
+        "train": {
+          "accuracy": 0.9623,
+          "balanced_accuracy": 0.9623,
+          "roc_auc": 0.9926,
+          "log_loss": 0.2009
+        },
+        "val": {
+          "accuracy": 0.8182,
+          "balanced_accuracy": 0.8182,
+          "roc_auc": 0.8864,
+          "log_loss": 0.4271
+        }
+      }
+    ]
+  }
+}

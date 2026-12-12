@@ -1,0 +1,268 @@
+{
+  "test_size": 285,
+  "test_fakes": 142,
+  "test_reals": 143,
+  "test_groups": 277,
+  "metric_order": [
+    "accuracy",
+    "accuracy_95ci",
+    "balanced_accuracy",
+    "balanced_accuracy_95ci",
+    "precision_fake",
+    "recall_fake (sensitivity)",
+    "specificity (recall_real)",
+    "f1_fake",
+    "precision_real",
+    "f1_real",
+    "roc_auc",
+    "roc_auc_95ci",
+    "pr_auc (fake)",
+    "false_positive_rate",
+    "false_negative_rate",
+    "brier_score",
+    "expected_calibration_error",
+    "log_loss",
+    "mean_confidence_correct",
+    "mean_confidence_wrong"
+  ],
+  "test": {
+    "Legacy DeepGuard (unchanged)": {
+      "accuracy": 0.5017543859649123,
+      "balanced_accuracy": 0.5,
+      "precision_fake": 0.0,
+      "recall_fake (sensitivity)": 0.0,
+      "specificity (recall_real)": 1.0,
+      "f1_fake": 0.0,
+      "precision_real": 0.5017543859649123,
+      "f1_real": 0.6682242990654206,
+      "roc_auc": 0.4833546734955186,
+      "pr_auc (fake)": 0.4947790774508287,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "brier_score": 0.47986547273699437,
+      "expected_calibration_error": 0.47901233609746313,
+      "log_loss": 2.0999593028465906,
+      "mean_confidence_correct": 0.980783392568542,
+      "mean_confidence_wrong": 0.980749934158278,
+      "confusion": {
+        "TP": 0,
+        "FN": 142,
+        "TN": 143,
+        "FP": 0
+      },
+      "accuracy_95ci": [
+        0.4387710347296813,
+        0.5607142857142857
+      ],
+      "balanced_accuracy_95ci": [
+        0.5,
+        0.5
+      ],
+      "roc_auc_95ci": [
+        0.4148393188444209,
+        0.5513193034932166
+      ]
+    },
+    "Embedding branch": {
+      "accuracy": 0.8385964912280702,
+      "balanced_accuracy": 0.8387176204077612,
+      "precision_fake": 0.8157894736842105,
+      "recall_fake (sensitivity)": 0.8732394366197183,
+      "specificity (recall_real)": 0.8041958041958042,
+      "f1_fake": 0.8435374149659864,
+      "precision_real": 0.8646616541353384,
+      "f1_real": 0.8333333333333334,
+      "roc_auc": 0.9113070028562986,
+      "pr_auc (fake)": 0.9010612716631876,
+      "false_positive_rate": 0.1958041958041958,
+      "false_negative_rate": 0.1267605633802817,
+      "brier_score": 0.11695819302401537,
+      "expected_calibration_error": 0.04723241132643316,
+      "log_loss": 0.37754266317466434,
+      "mean_confidence_correct": 0.8800110706943209,
+      "mean_confidence_wrong": 0.7441759751908371,
+      "confusion": {
+        "TP": 124,
+        "FN": 18,
+        "TN": 115,
+        "FP": 28
+      },
+      "accuracy_95ci": [
+        0.7958477508650519,
+        0.8788955041928851
+      ],
+      "balanced_accuracy_95ci": [
+        0.7964632154586533,
+        0.8794877817136403
+      ],
+      "roc_auc_95ci": [
+        0.8770343625103348,
+        0.9406302221728519
+      ]
+    },
+    "Texture branch": {
+      "accuracy": 0.8350877192982457,
+      "balanced_accuracy": 0.8350241307987787,
+      "precision_fake": 0.8467153284671532,
+      "recall_fake (sensitivity)": 0.8169014084507042,
+      "specificity (recall_real)": 0.8531468531468531,
+      "f1_fake": 0.8315412186379928,
+      "precision_real": 0.8243243243243243,
+      "f1_real": 0.8384879725085911,
+      "roc_auc": 0.9104205653501428,
+      "pr_auc (fake)": 0.901783492861026,
+      "false_positive_rate": 0.14685314685314685,
+      "false_negative_rate": 0.18309859154929578,
+      "brier_score": 0.11901761336637773,
+      "expected_calibration_error": 0.03857668111054345,
+      "log_loss": 0.3900082222809909,
+      "mean_confidence_correct": 0.848273866985293,
+      "mean_confidence_wrong": 0.7117255271959559,
+      "confusion": {
+        "TP": 116,
+        "FN": 26,
+        "TN": 122,
+        "FP": 21
+      },
+      "accuracy_95ci": [
+        0.7892767548195748,
+        0.8794432749417337
+      ],
+      "balanced_accuracy_95ci": [
+        0.7887227359065333,
+        0.8791312325526954
+      ],
+      "roc_auc_95ci": [
+        0.8708436224025936,
+        0.9435473604918049
+      ]
+    },
+    "GAN-face specialist (calibrated fusion)": {
+      "accuracy": 0.9157894736842105,
+      "balanced_accuracy": 0.9157884369151974,
+      "precision_fake": 0.9154929577464789,
+      "recall_fake (sensitivity)": 0.9154929577464789,
+      "specificity (recall_real)": 0.916083916083916,
+      "f1_fake": 0.9154929577464789,
+      "precision_real": 0.916083916083916,
+      "f1_real": 0.916083916083916,
+      "roc_auc": 0.9629666108539348,
+      "pr_auc (fake)": 0.9553555594402198,
+      "false_positive_rate": 0.08391608391608392,
+      "false_negative_rate": 0.08450704225352113,
+      "brier_score": 0.06899943117877694,
+      "expected_calibration_error": 0.02935644801878765,
+      "log_loss": 0.24230406560532228,
+      "mean_confidence_correct": 0.909524965086489,
+      "mean_confidence_wrong": 0.747205785627961,
+      "confusion": {
+        "TP": 130,
+        "FN": 12,
+        "TN": 131,
+        "FP": 12
+      },
+      "accuracy_95ci": [
+        0.8815331010452961,
+        0.9477351916376306
+      ],
+      "balanced_accuracy_95ci": [
+        0.8814468865268107,
+        0.9478915430738105
+      ],
+      "roc_auc_95ci": [
+        0.9383740118527947,
+        0.9826370258603763
+      ]
+    },
+    "DeepGuard 2.0 final (specialist OR legacy)": {
+      "accuracy": 0.9157894736842105,
+      "balanced_accuracy": 0.9157884369151974,
+      "precision_fake": 0.9154929577464789,
+      "recall_fake (sensitivity)": 0.9154929577464789,
+      "specificity (recall_real)": 0.916083916083916,
+      "f1_fake": 0.9154929577464789,
+      "precision_real": 0.916083916083916,
+      "f1_real": 0.916083916083916,
+      "roc_auc": 0.9628188712695755,
+      "pr_auc (fake)": 0.9552819451364164,
+      "false_positive_rate": 0.08391608391608392,
+      "false_negative_rate": 0.08450704225352113,
+      "brier_score": 0.06920311801473099,
+      "expected_calibration_error": 0.028398092541693964,
+      "log_loss": 0.24545773576722005,
+      "mean_confidence_correct": 0.9062019181461078,
+      "mean_confidence_wrong": 0.747205785627961,
+      "confusion": {
+        "TP": 130,
+        "FN": 12,
+        "TN": 131,
+        "FP": 12
+      },
+      "accuracy_95ci": [
+        0.8815331010452961,
+        0.9477351916376306
+      ],
+      "balanced_accuracy_95ci": [
+        0.8814468865268107,
+        0.9478915430738105
+      ],
+      "roc_auc_95ci": [
+        0.9380317250222248,
+        0.982488239397609
+      ]
+    }
+  },
+  "mcnemar_legacy_vs_final": {
+    "legacy_right_final_wrong": 12,
+    "legacy_wrong_final_right": 130,
+    "p_value": 3.433143911796545e-26
+  },
+  "plots": [
+    {
+      "file": "confusion_matrices.png",
+      "title": "Confusion matrices, test split"
+    },
+    {
+      "file": "roc_curves.png",
+      "title": "ROC curves, test split"
+    },
+    {
+      "file": "pr_curves.png",
+      "title": "Precision-recall curves, test split"
+    },
+    {
+      "file": "reliability_diagram.png",
+      "title": "Reliability (calibration) diagram, test split"
+    },
+    {
+      "file": "score_histograms.png",
+      "title": "Score distributions by true class, test split"
+    },
+    {
+      "file": "regularisation_paths.png",
+      "title": "Training vs validation as regularisation changes (train/val only)"
+    },
+    {
+      "file": "learning_curves.png",
+      "title": "Learning curves: training vs validation accuracy by training-set size"
+    }
+  ],
+  "robustness_gan_specialist": {
+    "clean (as above)": {
+      "accuracy": 0.9157894736842105,
+      "roc_auc": 0.9629666108539348
+    },
+    "JPEG re-encoded at quality 75": {
+      "accuracy": 0.8105263157894737,
+      "roc_auc": 0.8924948291145474,
+      "n": 285
+    },
+    "downscaled to 50% and back": {
+      "accuracy": 0.6771929824561403,
+      "roc_auc": 0.7891756131192751,
+      "n": 285
+    },
+    "note": "GAN-face specialist only (the part that changed); the legacy ensemble was not re-run on the re-encoded copies."
+  },
+  "scope_note": "Test split: 285 held-out still images (143 real photos, 142 StyleGAN-generated faces), group-aware split with near-duplicates kept together; never used for training, model selection, calibration or threshold choice. Results describe this kind of data only."
+}

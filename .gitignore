@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+weights/final_*
+weights/*.part
+data/extracted/
+.pytest_cache/

@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "real": {
+      "readable": 7906,
+      "unreadable": 0,
+      "formats": [
+        [
+          "JPEG",
+          7906
+        ]
+      ],
+      "sizes": [
+        [
+          "256x256",
+          7906
+        ]
+      ],
+      "jpeg_table_sums": [
+        [
+          369,
+          7906
+        ]
+      ]
+    },
+    "fake": {
+      "readable": 948,
+      "unreadable": 0,
+      "formats": [
+        [
+          "JPEG",
+          948
+        ]
+      ],
+      "sizes": [
+        [
+          "256x256",
+          948
+        ]
+      ],
+      "jpeg_table_sums": [
+        [
+          369,
+          948
+        ]
+      ]
+    }
+  },
+  "exact_duplicate_groups": 0,
+  "files_in_both_classes": 0,
+  "fresh_split": {
+    "train": 1326,
+    "val": 282,
+    "test": 288
+  }
+}

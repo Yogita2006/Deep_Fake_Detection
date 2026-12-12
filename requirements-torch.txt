@@ -1,0 +1,3 @@
+# Optional, much faster inference: the original PyTorch/timm model classes
+torch>=2.1
+timm>=0.9

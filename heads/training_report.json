@@ -1,0 +1,58 @@
+{
+  "train_size": 1325,
+  "val_size": 286,
+  "branches_val": {
+    "embedding": {
+      "accuracy": 0.8706,
+      "balanced_accuracy": 0.8706,
+      "roc_auc": 0.9331,
+      "log_loss": 0.3375
+    },
+    "texture": {
+      "accuracy": 0.8182,
+      "balanced_accuracy": 0.8182,
+      "roc_auc": 0.8864,
+      "log_loss": 0.4271
+    }
+  },
+  "branches_train_fit": {
+    "embedding": {
+      "accuracy": 0.9751,
+      "balanced_accuracy": 0.9751,
+      "roc_auc": 0.9984,
+      "log_loss": 0.1456
+    },
+    "texture": {
+      "accuracy": 0.9623,
+      "balanced_accuracy": 0.9623,
+      "roc_auc": 0.9926,
+      "log_loss": 0.2009
+    }
+  },
+  "fusion_oof_train": {
+    "accuracy": 0.8823,
+    "balanced_accuracy": 0.8823,
+    "roc_auc": 0.959,
+    "log_loss": 0.2591
+  },
+  "fusion_val_uncalibrated": {
+    "accuracy": 0.8986,
+    "balanced_accuracy": 0.8985,
+    "roc_auc": 0.9579,
+    "log_loss": 0.2619
+  },
+  "fusion_val_calibrated": {
+    "accuracy": 0.8986,
+    "balanced_accuracy": 0.8986,
+    "roc_auc": 0.9579,
+    "log_loss": 0.2611
+  },
+  "fusion_weights": {
+    "embedding": 0.7774,
+    "texture": 0.8516
+  },
+  "platt": {
+    "a": 0.9716645781382957,
+    "b": 0.13315283848358192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15,
+    "folds": 20,
+    "test_folds": 3,
+    "val_folds": 3,
+    "near_duplicate_phash_hamming": 8,
+    "balance_classes": true
+  },
+  "backbone_checkpoint": "final_111_DeepFakeClassifier_tf_efficientnet_b7_ns_0_36",
+  "heads": {
+    "embedding": {
+      "C": 0.01,
+      "feature": "B7 pooled features (2560), checkpoint final_111, frozen"
+    },
+    "texture": {
+      "C": 0.01,
+      "feature": "deepguard2.texture (3017)",
+      "train_augmented_copies": 2
+    }
+  },
+  "fusion": {
+    "inputs": [
+      "embedding",
+      "texture"
+    ],
+    "model": "logistic regression on 5-fold out-of-fold branch logits",
+    "C": 1.0
+  },
+  "calibration": "Platt scaling on the validation split",
+  "threshold": 0.5,
+  "augmentation": "horizontal flip, rescale 0.7-1.0, rotation +-5 deg, brightness/contrast +-15%, mild blur, JPEG 60-95 (training copies only)",
+  "decision": {
+    "rule": "fake if GAN-face specialist calibrated P > threshold OR legacy ensemble P > threshold; reported P = max",
+    "reason": "see reports/experiment_log.jsonl (decision-rule entries)"
+  }
+}
